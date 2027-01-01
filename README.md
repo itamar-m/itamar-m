@@ -1,6 +1,6 @@
 # Hi, I'm Itamar 👋
 
-Software Engineer in Lausanne, Switzerland, working on the infrastructure behind live sports data at **Genius Sports**. I'm building my skills in applied AI, on the way to becoming a **Forward Deployed Engineer**.
+Software Engineer in Lausanne, Switzerland, working on the infrastructure behind live sports data at **Genius Sports**. I'm building my skills in applied AI, on the way to help my customers to better run their businesses.
 
 ## What I do
 
