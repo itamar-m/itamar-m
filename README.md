@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Itamar 👋
 
-<!--
-**itamar-m/itamar-m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer in Lausanne, Switzerland, working on the infrastructure behind live sports data at **Genius Sports**. I'm building my skills in applied AI, on the way to becoming a **Forward Deployed Engineer**.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Automate and operate the on-premises infrastructure in stadiums: 1,000+ servers, thousands of cameras and routers
+- Write Python and Ansible automation for servers, routers and switches
+- Manage secure remote access with Tailscale
+- Build observability with Grafana, and handle incident response and root cause analysis
+
+## Background
+
+- 20 years at IBM: software development, global operations, technical pre-sales, systems availability and worldwide crisis management (Emergency Response Manager for 8 years)
+- Worked with customers across Latin America, the United States and Europe
+
+## Tech
+
+`Python` `Java` `Ansible` `Linux` `Docker` `Kubernetes` `AWS` `Tailscale` `Grafana` `Git` `CI/CD`
+
+## Currently learning
+
+- LLM applications: APIs, structured outputs, tool calling
+- Retrieval-Augmented Generation (RAG) and agents
+- Evaluation and running AI in production (MLOps)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/itamarpinto/)
